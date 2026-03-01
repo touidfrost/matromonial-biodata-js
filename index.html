@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Elite Matrimony</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="logo-section">
+    <img src="https://cdn-icons-png.flaticon.com/512/3064/3064197.png" alt="Logo">
+    <h1>Elite Matrimony</h1>
+    <p>Find Your Perfect Life Partner</p>
+</div>
+
+<div class="form-container">
+    <h2>Matrimonial Biodata Form</h2>
+
+    <form id="biodataForm">
+
+        <div class="input-group">
+            <label>Full Name</label>
+            <input type="text" id="name">
+            <div class="error" id="nameError"></div>
+        </div>
+
+        <div class="input-group">
+            <label>Email</label>
+            <input type="text" id="email">
+            <div class="error" id="emailError"></div>
+        </div>
+
+        <div class="input-group">
+            <label>Phone Number</label>
+            <input type="text" id="phone">
+            <div class="error" id="phoneError"></div>
+        </div>
+
+        <div class="input-group">
+            <label>Age</label>
+            <input type="number" id="age">
+            <div class="error" id="ageError"></div>
+        </div>
+
+        <div class="input-group">
+            <label>Gender</label>
+            <select id="gender">
+                <option value="">Select Gender</option>
+                <option>Male</option>
+                <option>Female</option>
+            </select>
+            <div class="error" id="genderError"></div>
+        </div>
+
+        <div class="input-group">
+            <label>Password</label>
+            <input type="password" id="password">
+        </div>
+
+        <div class="input-group">
+            <label>Confirm Password</label>
+            <input type="password" id="confirmPassword">
+            <div class="error" id="passwordError"></div>
+        </div>
+
+        <div class="input-group">
+            <label>Upload Photo</label>
+            <input type="file" id="photo" accept="image/*">
+            <img id="preview">
+        </div>
+
+        <button type="submit">Create Profile</button>
+
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
